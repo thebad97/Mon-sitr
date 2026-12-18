@@ -1,0 +1,105 @@
+body{
+    background-color: aquamarine;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+    color: black;
+    line-height: 1,6;
+    max-width: 800px;
+    margin: auto;
+    padding: 20px;
+    
+}
+.centre{
+    color: rgb(20, 86, 184);
+    text-align: center;
+}
+#photo-profil{
+    display: block;
+    margin: auto;
+    border-radius: 50%;
+    border: 4px solid rgb(6, 174, 96);
+
+}
+h2{
+    border-bottom: 3px solid color rgba(237, 4, 4, 0.991);
+    padding-bottom: 4px;
+    margin-top: 30px;
+}
+a{
+    color: darkorange;
+    border-radius: 6cqh;
+}
+a:hover{
+    border: solid rgb(12, 35, 121);
+    border-top: 2px solid rgb(5, 56, 105);
+    
+}
+hr{
+    border: none rgb(32, 158, 201);
+    border-top: 3px solid cornsilk;
+}
+.menu{
+    padding: 10px;
+    border-radius: 8px;
+    text-align: center;
+}
+
+table{
+    border-collapse: collapse;
+    width: 100%;
+    background-color: rgb(70, 158, 143);
+    margin-bottom: 20px;
+}
+caption{
+    font-weight: bold;
+    padding: 8px;
+}
+th, td{
+    border: 1px solid rgb(215, 241, 230);
+}
+th{
+    background-color: rgb(10, 50, 160)
+    rgb(27, 151, 50)
+}
+tbody tr:nth-child(even){
+    background-color: rgb(60, 166, 108);
+}
+form{
+    background-color: rgb(14, 156, 149);
+    padding: 20px;
+    border-radius: 10px;
+}
+::placeholder{
+    text-align: center;
+    display: block;
+    font-weight: bold;
+    margin-top: 12px;
+}
+input, select, textarea{
+    width: 100%;
+    box-sizing: border-box;
+    padding: 8px;
+    border: 1px solid rgb(5, 152, 150);
+    border-radius: 5px;
+    font-family: inherit;
+    font-size: large;
+}
+input[type="checkbox"]{
+    width: auto;
+}
+input:focus, select:focus, textarea:focus{
+    outline: 2px solid rgb(0, 0, 0);
+}
+button{
+    margin-top: 15px;
+    background-color: rgb(30, 90, 70);
+    color: rgb(255, 255, 255);
+    border: none;
+    padding: 15px 25px;
+    border-radius: 5px;
+    font-size: 13px;
+    cursor: pointer;
+
+}
+button:hover{
+    background-color: aqua;
+}
